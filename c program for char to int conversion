@@ -1,0 +1,9 @@
+#include <stdio.h>
+int main() {
+    int digit = 5; 
+    char ch;
+    ch = digit + '0'; 
+   printf("Integer Digit: %d\n", digit);
+    printf("Converted Character Digit: %c\n", ch);
+ return 0;
+}
